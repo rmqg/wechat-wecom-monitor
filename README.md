@@ -1,8 +1,10 @@
 # 微信 / 企业微信本地消息监控
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 **5 分钟可跑离线合成数据演示；真实部署难度高，两者不是一回事。** 离线演示不需要客户端、密钥、真实聊天或 agent；真实采集需要你自己的已授权设备、本地数据库、对应密钥和可用的客户端适配，不能保证一次安装即用。
 
-版本 **0.1.0**，MIT。目标是把本地消息确定性分为 **CALL / DIGEST / IGNORE**，不是替你回复消息的机器人。
+版本 **0.1.0**，[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）。目标是把本地消息确定性分为 **CALL / DIGEST / IGNORE**，不是替你回复消息的机器人。
 
 ## 先跑离线演示
 
